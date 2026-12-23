@@ -26,6 +26,7 @@ if (motionPreference.matches && 'IntersectionObserver' in window) {
   }, { threshold:0, rootMargin:'0px 0px 30px 0px' });
   [
     '.about-layout > *', '.experience .section-heading', '.experience-item',
+    '.international-intro', '.event-card', '.hospitality-card',
     '.work-intro', '.brand-feature', '.gallery-header', '.gallery .project',
     '.expertise .section-heading', '.skills-grid article', '.contact-layout > *'
   ].forEach(selector => document.querySelectorAll(selector).forEach((el,i) => {
